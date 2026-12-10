@@ -1,0 +1,15 @@
+[package]
+name = "kami-core"
+version = "0.2.15"
+edition = "2021"
+description = "Hybrid Rust native memory-pattern scanner, FFI bridge, and SHA-256 release verifier for Kami-InjectionFucker."
+
+[lib]
+name = "kami_core"
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
