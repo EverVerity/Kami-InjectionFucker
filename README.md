@@ -10,9 +10,12 @@ Kami-InjectionFucker inspects live JVM memory, rendering pipelines, Windows exec
 
 ## Showcase
 
-[![Kami-InjectionFucker Showcase](screenshots/showcase-thumb.png)](https://github.com/EverVerity/Kami-InjectionFucker/releases/download/v0.2.15/Kami-InjectionFucker-Showcase.mp4)
 
-[Watch / Download Showcase Video (1080p60 MP4)](https://github.com/EverVerity/Kami-InjectionFucker/releases/download/v0.2.15/Kami-InjectionFucker-Showcase.mp4)
+
+https://github.com/user-attachments/assets/1f2bb2a6-41a9-465e-a451-b5bf764be6f5
+
+
+
 
 ---
 
