@@ -6,7 +6,7 @@ use std::io::{self, BufReader, Read};
 use std::path::Path;
 use std::process;
 
-const OFFICIAL_EXE_SHA256: &str = "40b0a2e18363bc47a0f0e988ecf6115c2a05b9f7b5df345129dc6f7fce742492";
+const OFFICIAL_EXE_SHA256: &str = "57f7027527d434930edac3885c818a6f5495098c6ec4cece8c9eb02c4853e606";
 
 struct Sha256 {
     state: [u32; 8],
