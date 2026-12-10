@@ -76,6 +76,19 @@ Official standalone releases are published under [GitHub Releases](https://githu
 
 ---
 
+## VirusTotal Verification
+
+Official release binary scan summary:
+
+| Binary | Detection Ratio | Report |
+|---|---:|---|
+| `Kami-InjectionFucker.exe` | **1 / 61** | [View VirusTotal Report](https://www.virustotal.com/gui/file/3d3ae89da8079d1cce49f0d4eb1f6d5e8889e150c6187b93ed05493d3cbc0a54) |
+
+- **Major Antivirus Engines (0 Detections):** Clean across Microsoft Defender, Kaspersky, Bitdefender, ESET, Malwarebytes, CrowdStrike, SentinelOne, Sophos, Avast, and TrendMicro.
+- **Why 1 Generic Heuristic Flag (`APEX`) Appears:** Standalone forensic tools that invoke read-only Windows process memory APIs, filesystem journal queries, and request UAC elevation commonly trigger single-engine machine-learning heuristics on unsigned executables. All analysis runs strictly locally in read-only mode with zero network telemetry.
+
+---
+
 ## License & Notice
 
 Proprietary software. Unauthorized reverse engineering, decompilation, or development of bypass mechanisms against this tool is prohibited.
