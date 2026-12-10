@@ -8,6 +8,14 @@ Kami-InjectionFucker inspects live JVM memory, rendering pipelines, Windows exec
 
 ---
 
+## Showcase
+
+[![Kami-InjectionFucker Showcase](screenshots/showcase-thumb.png)](https://github.com/EverVerity/Kami-InjectionFucker/releases/download/v0.2.15/Kami-InjectionFucker-Showcase.mp4)
+
+[Watch / Download Showcase Video (1080p60 MP4)](https://github.com/EverVerity/Kami-InjectionFucker/releases/download/v0.2.15/Kami-InjectionFucker-Showcase.mp4)
+
+---
+
 ## Important Notice
 
 Kami-InjectionFucker performs low-level read-only inspection across live process memory, system execution records, filesystem journals, and integrity state. Because these APIs overlap with security tooling, antivirus heuristics may generate false positives.
