@@ -2,9 +2,9 @@
 
 Deep forensic analysis, JVM injection detection, and anti-bypass inspection engine for Minecraft screenshare verification on Windows.
 
-Kami-InjectionFucker inspects live JVM memory, rendering pipelines, Windows execution archives, NTFS metadata, kernel integrity state, and anti-forensics activity through a multi-stage read-only inspection pipeline. Includes an English default interface with live Turkish (`TR` / `EN`) switching.
+Kami-InjectionFucker inspects live JVM memory, rendering pipelines, Windows execution archives, NTFS metadata, kernel integrity state, and anti-forensics activity through a multi-stage read-only inspection pipeline. Includes an English default interface with live Turkish (`TR` / `EN`) switching, plus **Kami Plus** server-backed deep forensics and the interactive **Ask Agent** analyst workspace.
 
-> This repository hosts official documentation, the open-source Rust verification/scanning crate (`kami-core`), and standalone releases. Proprietary detection rules, heuristics, and scoring internals are maintained privately.
+> This repository hosts official documentation, interface previews, and the open-source Rust verification/scanning crate (`kami-core`). Proprietary detection rules, Kami Plus server intelligence packs, heuristics, and standalone builds are maintained privately.
 
 ---
 
@@ -23,8 +23,9 @@ https://github.com/user-attachments/assets/1f2bb2a6-41a9-465e-a451-b5bf764be6f5
 
 Kami-InjectionFucker performs low-level read-only inspection across live process memory, system execution records, filesystem journals, and integrity state. Because these APIs overlap with security tooling, antivirus heuristics may generate false positives.
 
-- All analysis executes strictly locally in read-only mode.
-- No telemetry, user files, or personal data are transmitted externally.
+- All local analysis executes strictly in read-only mode.
+- Standard Edition runs 100% offline with zero external transmission.
+- Kami Plus authenticates via a 6-digit PIN to load RAM-only forensic intelligence packs without writing signatures to disk; Ask Agent sends bounded finding metadata only when explicitly queried.
 
 ---
 
@@ -43,20 +44,42 @@ Kami-InjectionFucker performs low-level read-only inspection across live process
 - Analyzes NTFS change journals and Alternate Data Streams while distinguishing routine OS journal rotation from manual tampering or deletion.
 
 ### Anti-Forensics & Command Correlation
-- Correlates system logs, command histories, registry execution traces, and resolver caches for evidence-destruction, timestamp manipulation, service tampering, and obfuscated script execution.
+- Correlates system logs, PowerShell/command histories, registry execution traces, and resolver caches for evidence-destruction, timestamp manipulation, service tampering, and obfuscated script execution.
 - Inspects static PE structure, Java bytecode heuristics, and mod configuration profiles without executing target files.
+
+### Kami Plus Deep Forensics Engine
+- **Server-Delivered RAM Rule Pack:** Delivers expanded cheat/loader domains (including auth APIs), execution tokens, and deep JVM RAM budgets (up to `1024 MiB`) strictly in volatile memory after valid PIN verification — zero Plus signatures stored on disk.
+- **Anti-Self-Destruct & Bypass Detection:** Flags Executed & Deleted binaries, Executed & Modified tampering, direct execution from WinRAR/7-Zip archive temp folders, Virtual/Encrypted volume launches (VHD, VeraCrypt, ImDisk, RAMDisk, SMB), and unplugged USB / unmounted drive executions.
+- **Persistent Forensic Caches & Tampering Audits:** Correlates MUICache, AppCompat Store, Windows PCA logs, Recent `.lnk` shortcuts, Windows Timeline (`ActivitiesCache.db`), `RunMRU` / startup persistence, Windows Defender exclusion abuse, and Security Event `4616` system clock tampering.
+- **Macro, Clicker & Disguised Binary Forensics:** Detects `JNativeHook` generic clicker libraries, AutoHotkey / hardware mouse macro scripts, hidden-attribute binaries, and PE/JAR executables disguised under image, audio, or document extensions.
+
+### Ask Agent (Interactive Forensic Assistant)
+- **Cause-and-Effect Deduction:** Connects PowerShell commands, timestamps, and correlated scan traces into concise step-by-step investigative chains explaining likely intent and exact manual verification steps.
+- **Category-Wide & Single-Finding Queries:** Supports asking about an entire finding category at once (e.g., all Anti-Forensics traces in a single query) or drilling into individual findings, with instant `EN` / `TR` translation of existing answers without consuming additional quota.
 
 ---
 
 ## Interface
 
-### Main Console
+### Edition Launcher (Standard & Kami Plus)
+![Kami-InjectionFucker Edition Launcher](assets/kami-plus-launcher.png)
+
+### Kami Plus Main Console
+![Kami Plus Main Console](assets/kami-plus-home.png)
+
+### Kami Plus Forensic Findings
+![Kami Plus Forensic Findings](assets/kami-plus-findings.png)
+
+### Ask Agent (EN / TR Instant Switch)
+| Ask Agent (English) | Ask Agent (Instant Turkish Switch) |
+| :---: | :---: |
+| ![Ask Agent EN](assets/kami-plus-agent-en.png) | ![Ask Agent TR](assets/kami-plus-agent-tr.png) |
+
+### Standard Console & Forensic Details
 ![Kami-InjectionFucker Main Console](assets/home.png)
 
-### Scan Summary
 ![Kami-InjectionFucker Scan Results](assets/results.png)
 
-### Forensic Finding Details
 ![Kami-InjectionFucker Finding Details](assets/details.png)
 
 ---
@@ -71,32 +94,15 @@ Kami-InjectionFucker performs low-level read-only inspection across live process
 
 ## Security & Privacy
 
-- **100% Local Execution:** All inspection runs offline on the inspected machine.
 - **Read-Only Analysis:** Never modifies target processes, game files, or system logs.
 - **Zero-Trace Discipline:** Avoids polluting Explorer dialog MRU keys or leaving background worker processes on exit.
+- **RAM-Only Plus Rules:** Kami Plus intelligence packs exist only in volatile memory during authenticated sessions and are never persisted to disk.
 
 ---
 
-## Download & SHA-256 Verification
+## Availability & Distribution
 
-Official standalone releases are published under [GitHub Releases](https://github.com/EverVerity/Kami-InjectionFucker/releases).
-
-| Platform | Binary | Size | SHA-256 |
-|---|---|---:|---|
-| Windows x64 | `Kami-InjectionFucker.exe` | 56.8 MB | `3d3ae89da8079d1cce49f0d4eb1f6d5e8889e150c6187b93ed05493d3cbc0a54` |
-
----
-
-## VirusTotal Verification
-
-Official release binary scan summary:
-
-| Binary | Detection Ratio | Report |
-|---|---:|---|
-| `Kami-InjectionFucker.exe` | **1 / 61** | [View VirusTotal Report](https://www.virustotal.com/gui/file/3d3ae89da8079d1cce49f0d4eb1f6d5e8889e150c6187b93ed05493d3cbc0a54) |
-
-- **Major Antivirus Engines (0 Detections):** Clean across Microsoft Defender, Kaspersky, Bitdefender, ESET, Malwarebytes, CrowdStrike, SentinelOne, Sophos, Avast, and TrendMicro.
-- **Why 1 Generic Heuristic Flag (`APEX`) Appears:** Standalone forensic tools that invoke read-only Windows process memory APIs, filesystem journal queries, and request UAC elevation commonly trigger single-engine machine-learning heuristics on unsigned executables. All analysis runs strictly locally in read-only mode with zero network telemetry.
+This repository serves as the official documentation and showcase page for **Kami-InjectionFucker**. Standalone binaries are not distributed publicly via GitHub Releases; verified builds and Kami Plus access are distributed privately to authorized staff and communities.
 
 ---
 
