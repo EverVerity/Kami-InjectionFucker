@@ -106,8 +106,8 @@ Official standalone releases are published under [GitHub Releases](https://githu
 
 | Platform | Binary | Size | SHA-256 |
 |---|---|---:|---|
-| Windows x64 | `Kami-InjectionFucker.exe` | 53.8 MB | `32c5359549259adebc79fab4813aa6f200a1e145d070aa8ca79ff2524662bb58` |
-| Linux x64 | `Kami-InjectionFucker-Linux-x64` | 101.8 MB | `f7339e0a9d250bf69f4c24032caed87c6656a90f728e54b30f3f3f25b6dd2546` |
+| Windows x64 | `Kami-InjectionFucker.exe` | 53.9 MB | `08827d83081c98ea622367cbe6eed18e821df5a9d00545bd10227831d5d7696d` |
+| Linux x64 | `Kami-InjectionFucker-Linux-x64` | 101.8 MB | `6237c5503707cd74884b48ac29e798141fe1441d19c9866da27d59d92553c7b7` |
 
 ---
 
