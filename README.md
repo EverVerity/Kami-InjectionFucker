@@ -4,7 +4,7 @@ Deep forensic analysis, JVM injection detection, and anti-bypass inspection engi
 
 Kami-InjectionFucker inspects live JVM memory, rendering pipelines, Windows execution archives, NTFS metadata, kernel integrity state, and anti-forensics activity through a multi-stage read-only inspection pipeline. Includes an English default interface with live Turkish (`TR` / `EN`) switching, plus **Kami Plus** server-backed deep forensics and the interactive **Ask Agent** analyst workspace.
 
-> This repository hosts official documentation, interface previews, and the open-source Rust verification/scanning crate (`kami-core`). Proprietary detection rules, Kami Plus server intelligence packs, heuristics, and standalone builds are maintained privately.
+> This repository hosts official documentation, interface previews, and the open-source Rust verification/scanning crate (`kami-core`). Proprietary detection rules, Kami Plus server intelligence packs, and heuristics are maintained privately.
 
 ---
 
@@ -100,9 +100,14 @@ Kami-InjectionFucker performs low-level read-only inspection across live process
 
 ---
 
-## Availability & Distribution
+## Download & SHA-256 Verification
 
-This repository serves as the official documentation and showcase page for **Kami-InjectionFucker**. Standalone binaries are not distributed publicly via GitHub Releases; verified builds and Kami Plus access are distributed privately to authorized staff and communities.
+Official standalone releases are published under [GitHub Releases](https://github.com/EverVerity/Kami-InjectionFucker/releases).
+
+| Platform | Binary | Size | SHA-256 |
+|---|---|---:|---|
+| Windows x64 | `Kami-InjectionFucker.exe` | 53.8 MB | `32c5359549259adebc79fab4813aa6f200a1e145d070aa8ca79ff2524662bb58` |
+| Linux x64 | `Kami-InjectionFucker-Linux-x64` | 101.8 MB | `f7339e0a9d250bf69f4c24032caed87c6656a90f728e54b30f3f3f25b6dd2546` |
 
 ---
 
